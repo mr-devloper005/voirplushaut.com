@@ -3,157 +3,236 @@ import { slot4BrandConfig } from '@/editable/theme/brand.config'
 export const pagesContent = {
   home: {
     metadata: {
-      title: 'Stories, visuals, and discoverable content',
-      description: 'Explore articles, images, listings, and curated posts through a cleaner reading-first experience.',
-      openGraphTitle: 'Stories, visuals, and discoverable content',
-      openGraphDescription: 'Discover articles, visual posts, and connected content through a calmer reading-first experience.',
-      keywords: ['story platform', 'article site', 'visual content', 'content discovery'],
+      title: `${slot4BrandConfig.siteName} — Local Directory & Journal`,
+      description:
+        'The Local Directory of places worth visiting, and the Journal of stories worth reading. One connected home for both.',
+      openGraphTitle: `${slot4BrandConfig.siteName} — Local Directory & Journal`,
+      openGraphDescription:
+        'Discover neighbourhood businesses and thoughtful stories on one connected surface.',
+      keywords: ['local directory', 'neighbourhood businesses', 'stories', 'city guides', 'journal'],
     },
     hero: {
-      badge: 'Latest stories and visuals',
-      title: ['A thoughtful home for', 'stories, visuals, and discovery.'],
-      description: 'Explore fresh articles, image-led posts, and discoverable content across the platform through a calmer and clearer browsing experience.',
-      primaryCta: { label: 'Read latest stories', href: '/article' },
-      secondaryCta: { label: 'Explore visuals', href: '/image' },
-      searchPlaceholder: 'Search stories, visuals, listings, and more',
-      focusLabel: 'Focus',
-      featureCardBadge: 'latest cover rotation',
-      featureCardTitle: 'Latest posts shape the visual identity of the homepage.',
-      featureCardDescription: 'Recent images and stories stay at the center of the experience without changing any core platform behavior.',
+      badge: 'Directory · Journal',
+      title: ['Local places.', 'Slow reads.'],
+      description:
+        'A quieter corner for the neighbourhood — hand-picked businesses in the Local Directory and unhurried Stories & Guides in the Journal.',
+      primaryCta: { label: 'Browse the directory', href: '/listing' },
+      secondaryCta: { label: 'Open the journal', href: '/article' },
+      searchPlaceholder: 'Search for a place, a topic, a story…',
+      focusLabel: 'In focus',
+      featureCardBadge: 'This week on the shelf',
+      featureCardTitle: 'The latest additions shape the front of the site.',
+      featureCardDescription:
+        'Fresh places and new stories rotate through the cover as they are published.',
     },
     intro: {
-      badge: 'About the platform',
-      title: 'Built for reading, browsing, and connecting different kinds of content.',
+      badge: 'What we are',
+      title: 'Two surfaces, one calm home — a directory and a journal.',
       paragraphs: [
-        'This site brings together article-style reading, visual browsing, and structured discovery so visitors can move naturally between different content types.',
-        'Instead of separating stories, visuals, and supporting resources into disconnected surfaces, the platform keeps them connected in one place with consistent navigation and easier exploration.',
-        'Whether someone starts with a story, an image-led post, a listing, or a resource page, they can keep discovering related content without friction.',
+        'The Local Directory holds the places you can actually visit — with hours, addresses, and honest signals.',
+        'The Journal is where the reads live — city guides, quiet essays, and the kind of long-form you save for the weekend.',
+        'Move between them without losing your place. The whole point of one house is that the doors are always open.',
       ],
       sideBadge: 'At a glance',
       sidePoints: [
-        'Reading-first homepage with stronger emphasis on stories and imagery.',
-        'Connected sections for articles, visuals, listings, and supporting resources.',
-        'Cleaner browsing rhythm designed to make exploration feel easier.',
-        'Lightweight interactions that keep the experience fast and readable.',
+        'Directory listings with map, hours, contact, and photos.',
+        'Journal reads set on an editorial column — no clutter.',
+        'A calmer rhythm across every page, from hero to footer.',
+        'Curation over volume — every entry has to earn its spot.',
       ],
-      primaryLink: { label: 'Browse articles', href: '/article' },
-      secondaryLink: { label: 'See visuals', href: '/image' },
+      primaryLink: { label: 'Browse the directory', href: '/listing' },
+      secondaryLink: { label: 'Open the journal', href: '/article' },
+    },
+    stats: {
+      eyebrow: 'By the numbers',
+      title: 'A small platform, mostly on purpose.',
+      items: [
+        { value: 'Local', label: 'First' },
+        { value: 'Slow', label: 'By design' },
+        { value: 'Curated', label: 'Not crawled' },
+        { value: 'Ad-light', label: 'On purpose' },
+      ],
+    },
+    value: {
+      eyebrow: 'Why bother',
+      title: 'Made for the reader and the visitor — not the algorithm.',
+      items: [
+        {
+          title: 'Real details',
+          description:
+            'Addresses that match. Hours that are current. Photos taken by someone who was actually there.',
+        },
+        {
+          title: 'Unhurried reads',
+          description:
+            'Long-form set on an editorial column. Room to breathe between paragraphs.',
+        },
+        {
+          title: 'One connected surface',
+          description:
+            'The Directory and the Journal live under the same roof — one nav, one voice, one visual system.',
+        },
+        {
+          title: 'Small on purpose',
+          description:
+            'Fewer entries done well beats an infinite scroll of noise. Every listing earns its spot.',
+        },
+      ],
+    },
+    process: {
+      eyebrow: 'How it works',
+      title: 'From an empty page to a full shelf.',
+      steps: [
+        { number: '01', title: 'Send it in', body: 'Submit a place or a story with a few clean details.' },
+        { number: '02', title: 'We check', body: 'Hours, address, links, photos — the boring bits that matter.' },
+        { number: '03', title: 'Set the tone', body: 'Copy is trimmed to the calm voice of the rest of the site.' },
+        { number: '04', title: 'Publish', body: 'It goes live on the Directory or the Journal, wherever it fits.' },
+      ],
+    },
+    faq: {
+      eyebrow: 'Common questions',
+      title: 'Answers before you ask.',
+      items: [
+        {
+          q: 'Who is this for?',
+          a: 'Anyone who wants a quieter way to find neighbourhood places and thoughtful reading in one spot.',
+        },
+        {
+          q: 'How do listings get added?',
+          a: 'Owners or readers submit; we verify hours, address, and photos before publishing.',
+        },
+        {
+          q: 'Do you charge?',
+          a: 'The Directory and the Journal are free to browse. Featured slots and premium placement are optional.',
+        },
+        {
+          q: 'Can I contribute a story?',
+          a: 'Yes. Send a short pitch through the contact page — we like well-told local writing.',
+        },
+      ],
     },
     cta: {
-      badge: 'Start exploring',
-      title: 'Explore articles, visuals, and resources through one connected experience.',
-      description: 'Move between articles, image-led posts, listings, and resources through one clearer and more connected visual system.',
-      primaryCta: { label: 'Browse Articles', href: '/article' },
-      secondaryCta: { label: 'Contact Sales', href: '/contact' },
+      badge: 'Come inside',
+      title: 'Add a place. Send a story. Stay a while.',
+      description:
+        'Submit a business to the Local Directory, or a piece to the Journal. Everything gets a careful read.',
+      primaryCta: { label: 'Submit', href: '/create' },
+      secondaryCta: { label: 'Say hello', href: '/contact' },
     },
     taskSection: {
-      heading: 'Latest {label}',
-      descriptionSuffix: 'Browse the newest posts in this section.',
+      heading: 'Fresh in {label}',
+      descriptionSuffix: 'The latest additions in this shelf.',
     },
   },
   about: {
-    badge: 'Our Story',
-    title: 'A calmer, clearer way to explore content.',
-    description: `${slot4BrandConfig.siteName} is built to make long-form reading, visual discovery, and supporting resources feel like one unified experience.`,
+    badge: 'About',
+    title: 'A calmer, clearer way to find and read.',
+    description: '',
     paragraphs: [
-      'Instead of splitting everything into disconnected pages, the platform keeps related content easy to move through and easy to understand.',
-      'Whether someone starts with an article, listing, image post, or resource page, they can continue exploring without losing context.',
+      'The Directory is what you open when you want to actually visit somewhere — hours, address, contact, and a map that works.',
+      'The Journal is what you open when you want to sit down and read — long-form essays, quiet guides, and the occasional short.',
+      'Both surfaces share one voice, one visual language, and one goal: fewer things, better told.',
     ],
     values: [
       {
-        title: 'Reading-first experience',
-        description: 'We prioritize clarity, pacing, and structure so people can read, browse, and discover without noise.',
+        title: 'Verified over voluminous',
+        description: 'Every listing gets a check — address, hours, phone. If it is not right, it does not go in.',
       },
       {
-        title: 'Connected content surfaces',
-        description: 'Articles, visual posts, listings, resources, and profiles stay connected so discovery feels natural across the site.',
+        title: 'Editorial calm',
+        description: 'Reads are set on a proper column with real hierarchy. Nothing shouts.',
       },
       {
-        title: 'Simple and trustworthy',
-        description: 'We focus on clean navigation and clear page structure to help visitors find useful content faster.',
+        title: 'Local first',
+        description: 'This is a shelf, not a marketplace. The neighbourhood comes before the algorithm.',
       },
     ],
   },
   contact: {
-    eyebrow: `Contact ${slot4BrandConfig.siteName}`,
-    title: 'A support page that matches the product, not a generic contact form.',
-    description: 'Tell us what you are trying to publish, fix, or launch. We will route it through the right lane instead of forcing every request into the same support bucket.',
-    formTitle: 'Send a message',
+    eyebrow: `Get in touch`,
+    title: 'A message-shaped door, not a form-shaped wall.',
+    description:
+      'Add a listing to the Local Directory. Pitch a piece to the Journal. Fix a detail on your own page. Tell us what you need — no wrong lane.',
+    formTitle: 'Send a note',
   },
-
   search: {
     metadata: {
       title: 'Search',
-      description: 'Search posts, topics, categories, and content across the site.',
+      description: 'Search across the Local Directory and Stories & Guides.',
     },
     hero: {
-      badge: 'Search the archive',
-      title: 'Find stories, listings, visuals, and resources faster.',
-      description: 'Use keywords, categories, and content types to discover posts from every active section of the site.',
-      placeholder: 'Search by keyword, topic, category, or title',
+      badge: 'Search',
+      title: 'Find a place. Find a story.',
+      description:
+        'One box, both shelves. Type a name, a topic, or a category — we look across the Directory and the Journal.',
+      placeholder: 'Try a neighbourhood, a topic, or a business name',
     },
-    resultsTitle: 'Latest searchable content',
+    resultsTitle: 'Fresh across both shelves',
   },
   create: {
     metadata: {
-      title: 'Create',
-      description: 'Create and submit new content for the site.',
+      title: 'Submit',
+      description: 'Submit a listing or a story.',
     },
     locked: {
-      badge: 'Creator access',
-      title: 'Login to create new content.',
-      description: 'Use your account to open the publishing workspace and create posts for the active sections of this site.',
+      badge: 'Sign in required',
+      title: 'Sign in to submit a listing or a story.',
+      description:
+        'Members can submit to the Local Directory and pitch to the Journal. Sign in or create an account to open the submit window.',
     },
     hero: {
-      badge: 'Publishing workspace',
-      title: 'Create content for every active section.',
-      description: 'Choose the content type, add details, and prepare a clean post with images, links, summary, and body content.',
+      badge: 'Submit',
+      title: 'Add a place, or send in a story.',
+      description:
+        'Pick the shelf, fill the details, keep it honest. We review every entry before it goes live.',
     },
-    formTitle: 'Content details',
-    submitLabel: 'Submit content',
-    successTitle: 'Content submitted successfully.',
+    formTitle: 'Submission details',
+    submitLabel: 'Send it in',
+    successTitle: 'Thanks — we have it. Expect a reply soon.',
   },
   auth: {
     login: {
-      metadataDescription: 'Login page for this site.',
-      badge: 'Member access',
-      title: 'Welcome back to your publishing space.',
-      description: 'Login to continue browsing, managing submissions, and creating new content from your account.',
-      formTitle: 'Login',
+      metadataDescription: 'Sign in to your account.',
+      badge: 'Members',
+      title: 'Welcome back.',
+      description:
+        'Sign in to submit a listing to the Directory, pitch a piece to the Journal, or manage what you have already sent.',
+      formTitle: 'Sign in',
       submitLabel: 'Continue',
-      noAccount: 'No account matched these details. Create an account first, then login.',
-      success: 'Login successful. Redirecting...',
+      noAccount: 'That email and password did not match. Create an account first.',
+      success: 'Signed in. Taking you home…',
       createCta: 'Create an account',
     },
     signup: {
-      metadataDescription: 'Signup page for this site.',
-      badge: 'Site access',
-      title: 'Create your account and start publishing.',
-      description: 'Create an account to access the publishing workspace, save details, and submit content through the site.',
-      formTitle: 'Create account',
+      metadataDescription: 'Create your account.',
+      badge: 'New here',
+      title: 'Create an account.',
+      description:
+        'An account lets you submit to the Local Directory, send pitches to the Journal, and keep an eye on your submissions.',
+      formTitle: 'Get started',
       submitLabel: 'Create account',
       passwordShort: 'Use at least 4 characters for the password.',
-      success: 'Account created successfully. Redirecting...',
-      loginCta: 'Login',
+      success: 'Account ready. Taking you home…',
+      loginCta: 'Sign in',
     },
   },
   detailPages: {
     article: {
-      relatedTitle: 'Related articles',
-      fallbackTitle: 'Article details',
+      relatedTitle: 'Also in the Journal',
+      fallbackTitle: 'Story',
     },
     listing: {
-      relatedTitle: 'Related listings',
-      fallbackTitle: 'Listing details',
+      relatedTitle: 'More from the Directory',
+      fallbackTitle: 'Place',
     },
     image: {
-      relatedTitle: 'Related visuals',
-      fallbackTitle: 'Image details',
+      relatedTitle: 'More visuals',
+      fallbackTitle: 'Image post',
     },
     profile: {
-      relatedTitle: 'Suggested articles',
+      relatedTitle: 'Related reads',
       fallbackDescription: 'Profile details will appear here once available.',
-      visitButton: 'Visit Official Site',
+      visitButton: 'Visit official site',
     },
   },
 } as const
