@@ -155,7 +155,7 @@ export function EditableNavbar() {
               <img
                 src="/favicon.png?v=20260413"
                 alt={SITE_CONFIG.name}
-                className={`object-contain transition-all duration-500 ${shrunk ? 'h-7 w-7' : 'h-9 w-9'}`}
+                className={`object-contain transition-all duration-500 ${shrunk ? 'h-9 w-9' : 'h-9 w-9'}`}
               />
             </span>
             <div className="hidden flex-col leading-none sm:flex">
